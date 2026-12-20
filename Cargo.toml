@@ -1,0 +1,12 @@
+[package]
+name = "kyranzo_calculator"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "0.4"
+
+# Android package metadata used by cargo-quad-apk.
+[package.metadata.android]
+label = "Kyranzo Calculator"
+package = "com.kyranzo.calculator"
